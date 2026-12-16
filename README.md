@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Aeromotors Product API](#aeromotors-product-api) | `/v2/aeromotors/product` | 2 | One car part from aeromotors.fi. query is the full product URL. Prices stay in euros. |
-| [Aeromotors Search API](#aeromotors-search-api) | `/v2/aeromotors/search` | 2 | Car parts and accessories on aeromotors.fi. query is a parts keyword such as bosch, or a full search URL. page starts at 1. |
+| [Aeromotors Product API](#aeromotors-product-api) | `/v2/aeromotors/product` | 200 | One car part from aeromotors.fi. query is the full product URL. Prices stay in euros. |
+| [Aeromotors Search API](#aeromotors-search-api) | `/v2/aeromotors/search` | 200 | Car parts and accessories on aeromotors.fi. query is a parts keyword such as bosch, or a full search URL. page starts at 1. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One car part from aeromotors.fi. query is the full product URL. Prices stay in euros.
 
-`GET | POST https://api.piloterr.com/v2/aeromotors/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/aeromotors/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -156,7 +156,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Car parts and accessories on aeromotors.fi. query is a parts keyword such as bosch, or a full search URL. page starts at 1.
 
-`GET | POST https://api.piloterr.com/v2/aeromotors/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/aeromotors/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -326,7 +326,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/aeromotors/product` **2**, `/v2/aeromotors/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/aeromotors/product` **200**, `/v2/aeromotors/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Aeromotors API return?
 
